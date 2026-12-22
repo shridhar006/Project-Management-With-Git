@@ -1,0 +1,6 @@
+{
+  "name": "ShopSphere",
+  "description": "ShopSphere is a modern, responsive online shopping storefront featuring curated electronics, fashion, appliances, beauty, furniture, books, and sports essentials with search, filters, product details, persistent cart, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
